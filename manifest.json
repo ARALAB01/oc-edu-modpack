@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.27-1110",
+  "version": "2026.11.27-1202",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.262",
@@ -82,8 +82,8 @@
     },
     {
       "path": "skins/BALARA.png",
-      "size": 1745,
-      "sha256": "301d66f78b5637d3a7c4a382c8a07f33d46446035e289b0969005db727a4e580"
+      "size": 1951,
+      "sha256": "2cfe80189de910439aa6b0c7d033a697d238c9ed424f8b66caf3996b1003e0ca"
     }
   ]
 }
