@@ -1,0 +1,69 @@
+{
+  "name": "OC Edu Rebooted Modpack",
+  "version": "2026.11.27-0104",
+  "minecraft_version": "1.21.1",
+  "loader": "neoforge",
+  "loader_version": "21.1.262",
+  "sync_dirs": [
+    "mods",
+    "config",
+    "skins"
+  ],
+  "files": [
+    {
+      "path": "mods/create-1.21.1-6.0.10-280-slim.jar",
+      "size": 17452009,
+      "sha256": "f0652bee27460f2d26a748f537cb5d687981441378d3a526d17ffaab5a1072bb"
+    },
+    {
+      "path": "mods/create-aeronautics-neoforge-1.21.1.jar",
+      "size": 33123131,
+      "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e"
+    },
+    {
+      "path": "mods/flywheel-neoforge-1.21.1-1.0.6.jar",
+      "size": 873570,
+      "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e"
+    },
+    {
+      "path": "mods/ocedurebooted-0.1.0.jar",
+      "size": 2006400,
+      "sha256": "2bc52aac94dcedee0ea24b76d40729c93ff6fd750bb4936b8334cd8b1fe49d9a"
+    },
+    {
+      "path": "mods/oceduskins-1.0.0.jar",
+      "size": 8208,
+      "sha256": "5d3a4c1dfa81b719e84637f8c16545998db5ca4477e19b18e403049e3d88a3cd"
+    },
+    {
+      "path": "mods/opencomputers-1.9.4-5.jar",
+      "size": 25549994,
+      "sha256": "a34a9ae824ed03ca0269d614b7630fd65b201d33709206281e7880500cbb7593"
+    },
+    {
+      "path": "mods/ponder-neoforge-1.0.82+mc1.21.1.jar",
+      "size": 820109,
+      "sha256": "0cf4611ad853042b689ac386184c5bbe02950efcffddb49e5f604e82baddb0dc"
+    },
+    {
+      "path": "mods/rdpmouse-neoforge-1.21.1-1.0.0.jar",
+      "size": 13077,
+      "sha256": "a120f8f35050efca82bb1c1bb5b0e41fd5277398ca194201fce6a58d294ab507"
+    },
+    {
+      "path": "mods/Registrate-MC1.21-1.3.0+67.jar",
+      "size": 181448,
+      "sha256": "510f4041c41739f1d8ea8850ab8364d3e3a5fada8529beed5d9f479e2523db52"
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "size": 12986135,
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+    },
+    {
+      "path": "mods/ScalableCatsForce-NeoForge-3.7.1-build-11-with-library.jar",
+      "size": 16872119,
+      "sha256": "48cc7a8b4448d539aa7f4b56ae899b1484ec40ed8481af56818416726ee01193"
+    }
+  ]
+}
