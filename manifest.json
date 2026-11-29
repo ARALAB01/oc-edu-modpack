@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-0635",
+  "version": "2026.11.29-0934",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -206,9 +206,9 @@
       "side": "both"
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
-      "size": 1856959,
-      "sha256": "6273cfa446b338f165a9c799ddd78fcb320fad0b519a70d969165b7518d3bac8",
+      "path": "mods/sophisticatedcore-1.21.1-1.4.42.1892.jar",
+      "size": 1612665,
+      "sha256": "f73de1e89b9a0a1226a0fab99477fa346d8476b1faf25ff0ff298b29e9c7a086",
       "side": "both"
     },
     {
