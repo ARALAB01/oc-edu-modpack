@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-1959",
+  "version": "2026.11.29-2020",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -149,6 +149,12 @@
       "path": "mods/cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
       "size": 1266873,
       "sha256": "1482f72cc96e15d3e6a8f903246d112bc4f4112b524aa0465cda13c152b79b75",
+      "side": "both"
+    },
+    {
+      "path": "mods/CraftTweaker-neoforge-1.21.1-21.0.38.jar",
+      "size": 3465718,
+      "sha256": "4c4a95ca706e1aec41145b2db32737f2aebf1fdedefda0b35b651cad3fa4abaf",
       "side": "both"
     },
     {
@@ -368,6 +374,12 @@
       "side": "both"
     },
     {
+      "path": "mods/goblintraders-neoforge-1.21.1-1.11.2.jar",
+      "size": 462245,
+      "sha256": "523aebc80baab377072fe26c5ff9d1c3649764f185131e7849acd99833d406dd",
+      "side": "both"
+    },
+    {
       "path": "mods/guardvillagers-2.4.12-1.21.1.jar",
       "size": 283407,
       "sha256": "aab03d59216bd931a05434b2527e0d5b7641793bd0178a9958100579c4f11407",
@@ -395,6 +407,12 @@
       "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
       "size": 486912,
       "sha256": "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5",
+      "side": "both"
+    },
+    {
+      "path": "mods/inventorysorter-1.21-24.0.18.jar",
+      "size": 51266,
+      "sha256": "d91af72b83a96b479142c5bec82f0d424297118bd943a9d3ed79b4b76306c710",
       "side": "both"
     },
     {
@@ -516,6 +534,12 @@
       "size": 73938,
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
       "side": "client"
+    },
+    {
+      "path": "mods/neo_startinv-1.0.0-1.21.jar",
+      "size": 9275,
+      "sha256": "ff35eff1f878222a9d2d768ecd68a46a031416d9619f6fbad8d5fc33f0ecea62",
+      "side": "both"
     },
     {
       "path": "mods/netprodis-2.0.0+1.21.jar",
