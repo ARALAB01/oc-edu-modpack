@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.6.1: Автоматическая активация всех скачанных ресурс-паков из resourcepacks/ в options.txt при запуске игры."
+  "changelog": "v1.7.0: Зависимости модов (Curios, GeckoLib, Framework, SophisticatedCore, Waystones, Balm), территории (/claim), друзья с подтверждением в чате, обоюдные права с 60с защитой от тихой отмены, кнопка жалобы (/report), /teacher, пресеты графики и онлайн игроков в лаунчере."
 }

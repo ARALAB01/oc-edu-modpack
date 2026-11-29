@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-0549",
+  "version": "2026.11.29-0604",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.262",
@@ -26,6 +26,12 @@
       "side": "both"
     },
     {
+      "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
+      "size": 786010,
+      "sha256": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+      "side": "both"
+    },
+    {
       "path": "mods/chat_heads-0.15.1-neoforge-1.21.jar",
       "size": 89272,
       "sha256": "b1ed6a52efa3cb43e4c37e3982bc7b08116302511b8f675346f6aea6d3524e41",
@@ -44,9 +50,27 @@
       "side": "both"
     },
     {
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "size": 411934,
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "side": "both"
+    },
+    {
       "path": "mods/flywheel-neoforge-1.21.1-1.0.6.jar",
       "size": 873570,
       "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e",
+      "side": "both"
+    },
+    {
+      "path": "mods/framework-neoforge-1.21.1-0.13.19-signed.jar",
+      "size": 462399,
+      "sha256": "5ff7eafbb6c33702de71529c06003929199cdda7cefe9371e42ed90d62adcc95",
+      "side": "both"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+      "size": 638963,
+      "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
       "side": "both"
     },
     {
@@ -87,8 +111,8 @@
     },
     {
       "path": "mods/oceduessentials-1.0.0.jar",
-      "size": 64269,
-      "sha256": "f254a45057df1a818cfc1193286e1746ffe830544f96b6f0b44541413285f548",
+      "size": 90597,
+      "sha256": "1755793363b82382ad7ba18763c2bda20c3e50c36454541f0d13f7fe9118e5cc",
       "side": "both"
     },
     {
@@ -182,9 +206,15 @@
       "side": "both"
     },
     {
-      "path": "mods/waystones-neoforge-1.21.1-21.1.24.jar",
-      "size": 864768,
-      "sha256": "34bd840a3bf8d6934c9bf6f11ce6540ab2decbf5c5039c0b9aaba3b2979ceae3",
+      "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+      "size": 1856959,
+      "sha256": "6273cfa446b338f165a9c799ddd78fcb320fad0b519a70d969165b7518d3bac8",
+      "side": "both"
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
+      "size": 1254420,
+      "sha256": "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353",
       "side": "both"
     },
     {
