@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-0535",
+  "version": "2026.11.29-0543",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.262",
@@ -10,156 +10,188 @@
     "skins",
     "resourcepacks"
   ],
+  "client_only_prefixes": [
+    "sodium-",
+    "reeses-sodium-options-",
+    "immediatelyfast-",
+    "skinlayers3d-",
+    "chat_heads-",
+    "oceduskins-"
+  ],
   "files": [
     {
       "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
       "size": 573753,
-      "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5"
+      "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5",
+      "side": "both"
     },
     {
       "path": "mods/chat_heads-0.15.1-neoforge-1.21.jar",
       "size": 89272,
-      "sha256": "b1ed6a52efa3cb43e4c37e3982bc7b08116302511b8f675346f6aea6d3524e41"
+      "sha256": "b1ed6a52efa3cb43e4c37e3982bc7b08116302511b8f675346f6aea6d3524e41",
+      "side": "client"
     },
     {
       "path": "mods/create-1.21.1-6.0.10-280-slim.jar",
       "size": 17452009,
-      "sha256": "f0652bee27460f2d26a748f537cb5d687981441378d3a526d17ffaab5a1072bb"
+      "sha256": "f0652bee27460f2d26a748f537cb5d687981441378d3a526d17ffaab5a1072bb",
+      "side": "both"
     },
     {
       "path": "mods/create-aeronautics-neoforge-1.21.1.jar",
       "size": 33123131,
-      "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e"
+      "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+      "side": "both"
     },
     {
       "path": "mods/flywheel-neoforge-1.21.1-1.0.6.jar",
       "size": 873570,
-      "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e"
+      "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e",
+      "side": "both"
     },
     {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "size": 368896,
-      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "side": "client"
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.482.jar",
       "size": 7103912,
-      "sha256": "888be62ca773423c9cea78fe85085a8b87da2b4103178c8ca6951515f563ddd2"
+      "sha256": "888be62ca773423c9cea78fe85085a8b87da2b4103178c8ca6951515f563ddd2",
+      "side": "both"
     },
     {
       "path": "mods/journeymap-neoforge-1.21.1-6.0.0-beta.53.jar",
       "size": 3538766,
-      "sha256": "f1d6b029e969104743a5a37b7ef4b5fe3321780c110d92ce6b11d144c74775cd"
+      "sha256": "f1d6b029e969104743a5a37b7ef4b5fe3321780c110d92ce6b11d144c74775cd",
+      "side": "both"
     },
     {
       "path": "mods/lootr-neoforge-1.21.1-1.11.36.116.jar",
       "size": 970239,
-      "sha256": "a7f14eacdfd805f90acb25f0759f793f933664a61dc6e354c1bdb7b8df2265bd"
+      "sha256": "a7f14eacdfd805f90acb25f0759f793f933664a61dc6e354c1bdb7b8df2265bd",
+      "side": "both"
     },
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "size": 347249,
-      "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1"
+      "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+      "side": "both"
     },
     {
       "path": "mods/netprodis-2.0.0+1.21.jar",
       "size": 24425,
-      "sha256": "10e2911705a686f964781e4b94f6e02953f5e13fe379a2dac35e6efca3b3a973"
+      "sha256": "10e2911705a686f964781e4b94f6e02953f5e13fe379a2dac35e6efca3b3a973",
+      "side": "both"
     },
     {
       "path": "mods/oceduessentials-1.0.0.jar",
-      "size": 63220,
-      "sha256": "60c8beb5a1eade162fbbd38c9a779d0d282a31a4b9fe038c5f038fd48b6e569a"
+      "size": 64269,
+      "sha256": "f254a45057df1a818cfc1193286e1746ffe830544f96b6f0b44541413285f548",
+      "side": "both"
     },
     {
       "path": "mods/ocedurebooted-0.1.0.jar",
       "size": 2006400,
-      "sha256": "2bc52aac94dcedee0ea24b76d40729c93ff6fd750bb4936b8334cd8b1fe49d9a"
+      "sha256": "2bc52aac94dcedee0ea24b76d40729c93ff6fd750bb4936b8334cd8b1fe49d9a",
+      "side": "both"
     },
     {
       "path": "mods/oceduskins-1.0.0.jar",
       "size": 8208,
-      "sha256": "5d3a4c1dfa81b719e84637f8c16545998db5ca4477e19b18e403049e3d88a3cd"
+      "sha256": "5d3a4c1dfa81b719e84637f8c16545998db5ca4477e19b18e403049e3d88a3cd",
+      "side": "client"
     },
     {
       "path": "mods/opencomputers-1.9.4-5.jar",
       "size": 25549994,
-      "sha256": "a34a9ae824ed03ca0269d614b7630fd65b201d33709206281e7880500cbb7593"
+      "sha256": "a34a9ae824ed03ca0269d614b7630fd65b201d33709206281e7880500cbb7593",
+      "side": "both"
     },
     {
       "path": "mods/polymorph-neoforge-1.0.6+1.21.1.jar",
       "size": 172781,
-      "sha256": "2e50e96536dc1bce011f79c1af5ec2aba7e91f7c778b202359a0d1b838d253ef"
+      "sha256": "2e50e96536dc1bce011f79c1af5ec2aba7e91f7c778b202359a0d1b838d253ef",
+      "side": "both"
     },
     {
       "path": "mods/ponder-neoforge-1.0.82+mc1.21.1.jar",
       "size": 820109,
-      "sha256": "0cf4611ad853042b689ac386184c5bbe02950efcffddb49e5f604e82baddb0dc"
+      "sha256": "0cf4611ad853042b689ac386184c5bbe02950efcffddb49e5f604e82baddb0dc",
+      "side": "both"
     },
     {
       "path": "mods/rdpmouse-neoforge-1.21.1-1.0.0.jar",
       "size": 13077,
-      "sha256": "a120f8f35050efca82bb1c1bb5b0e41fd5277398ca194201fce6a58d294ab507"
+      "sha256": "a120f8f35050efca82bb1c1bb5b0e41fd5277398ca194201fce6a58d294ab507",
+      "side": "both"
     },
     {
       "path": "mods/reeses-sodium-options-neoforge-2.0.5+mc1.21.1.jar",
       "size": 102039,
-      "sha256": "492343c8c09f531d6d9b4b416401cf4aa18400b14aab4bb21fa5cba8e8b8d55d"
+      "sha256": "492343c8c09f531d6d9b4b416401cf4aa18400b14aab4bb21fa5cba8e8b8d55d",
+      "side": "client"
     },
     {
       "path": "mods/Registrate-MC1.21-1.3.0+67.jar",
       "size": 181448,
-      "sha256": "510f4041c41739f1d8ea8850ab8364d3e3a5fada8529beed5d9f479e2523db52"
+      "sha256": "510f4041c41739f1d8ea8850ab8364d3e3a5fada8529beed5d9f479e2523db52",
+      "side": "both"
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
       "size": 12986135,
-      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+      "side": "both"
     },
     {
       "path": "mods/ScalableCatsForce-NeoForge-3.7.1-build-11-with-library.jar",
       "size": 16872119,
-      "sha256": "48cc7a8b4448d539aa7f4b56ae899b1484ec40ed8481af56818416726ee01193"
+      "sha256": "48cc7a8b4448d539aa7f4b56ae899b1484ec40ed8481af56818416726ee01193",
+      "side": "both"
     },
     {
       "path": "mods/ScorchedGuns-1.5.jar",
       "size": 18972536,
-      "sha256": "6a4237c518fa36a56d3bf2a269fad508e2f4053a51e9c43381709b09806c2001"
+      "sha256": "6a4237c518fa36a56d3bf2a269fad508e2f4053a51e9c43381709b09806c2001",
+      "side": "both"
     },
     {
       "path": "mods/skinlayers3d-neoforge-1.10.1-mc1.21.1.jar",
       "size": 1966859,
-      "sha256": "b3e10dd28ba72f2bee961e6e783749f15eca84aee804aad74a4d6c97ddde8a79"
+      "sha256": "b3e10dd28ba72f2bee961e6e783749f15eca84aee804aad74a4d6c97ddde8a79",
+      "side": "client"
     },
     {
       "path": "mods/sodium-extra-neoforge-0.8.7+mc1.21.1.jar",
       "size": 397562,
-      "sha256": "d116168ddbc2d6ba1bfcd6562ebedb5fc8df7b83771ac255dfb63085e6cc40f6"
+      "sha256": "d116168ddbc2d6ba1bfcd6562ebedb5fc8df7b83771ac255dfb63085e6cc40f6",
+      "side": "client"
     },
     {
       "path": "mods/sodium-neoforge-0.8.12-beta.1+mc1.21.1.jar",
       "size": 1291422,
-      "sha256": "dc2838d5538db39414171fe86586ab89d1a30d2fd97f59229cc44cf3777f569d"
-    },
-    {
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.25.14.1410(1).jar",
-      "size": 976161,
-      "sha256": "1dfb12c07e69322b874f2a079e81743b9505aa10503cd528f6b97cb832c6ee0f"
+      "sha256": "dc2838d5538db39414171fe86586ab89d1a30d2fd97f59229cc44cf3777f569d",
+      "side": "client"
     },
     {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.25.14.1410.jar",
       "size": 976161,
-      "sha256": "1dfb12c07e69322b874f2a079e81743b9505aa10503cd528f6b97cb832c6ee0f"
+      "sha256": "1dfb12c07e69322b874f2a079e81743b9505aa10503cd528f6b97cb832c6ee0f",
+      "side": "both"
     },
     {
       "path": "mods/waystones-neoforge-1.21.1-21.1.24.jar",
       "size": 864768,
-      "sha256": "34bd840a3bf8d6934c9bf6f11ce6540ab2decbf5c5039c0b9aaba3b2979ceae3"
+      "sha256": "34bd840a3bf8d6934c9bf6f11ce6540ab2decbf5c5039c0b9aaba3b2979ceae3",
+      "side": "both"
     },
     {
       "path": "mods/waystonessable-1.0.7.jar",
       "size": 113903,
-      "sha256": "617af6cffce9f5a939e1e376972ccba6da6b6eca89edfb92cf98e9e62b3e3c45"
+      "sha256": "617af6cffce9f5a939e1e376972ccba6da6b6eca89edfb92cf98e9e62b3e3c45",
+      "side": "both"
     },
     {
       "path": "resourcepacks/.index/create-computercraft.pw.toml",
