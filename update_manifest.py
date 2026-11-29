@@ -24,7 +24,6 @@ CLIENT_ONLY_MOD_PREFIXES = (
     "dynamiclights-",
     "fastipping-",
     "notenoughcrashes-",
-    "trashslot-",
     "travelerstitles-",
     "item_descriptions-",
     "immersiveoverlays-",
