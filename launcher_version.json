@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.5.0",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "Первый релиз лаунчера OC Edu Rebooted (Новости, Баг-репорты, Предложение модов, Загрузка скинов, Автообновление)"
+  "changelog": "v1.5.0: Динамические пути при переносе .ocedurebooted, кнопка «Играть (без обновления)», автопоиск и проверка Java 21, лимит RAM по памяти ПК, проверка и восстановление текстур/ассетов, автообновление лаунчера и папка resourcepacks."
 }

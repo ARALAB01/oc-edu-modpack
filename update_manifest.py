@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timezone
 
 MODPACK_ROOT = os.path.dirname(os.path.abspath(__file__))
-SYNC_DIRS = ["mods", "config", "skins"]
+SYNC_DIRS = ["mods", "config", "skins", "resourcepacks"]
 MANIFEST_PATH = os.path.join(MODPACK_ROOT, "manifest.json")
 
 

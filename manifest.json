@@ -1,13 +1,14 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.28-0600",
+  "version": "2026.11.29-0422",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.262",
   "sync_dirs": [
     "mods",
     "config",
-    "skins"
+    "skins",
+    "resourcepacks"
   ],
   "files": [
     {
