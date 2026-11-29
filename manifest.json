@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-0422",
+  "version": "2026.11.29-0535",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.262",
@@ -11,6 +11,16 @@
     "resourcepacks"
   ],
   "files": [
+    {
+      "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "size": 573753,
+      "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5"
+    },
+    {
+      "path": "mods/chat_heads-0.15.1-neoforge-1.21.jar",
+      "size": 89272,
+      "sha256": "b1ed6a52efa3cb43e4c37e3982bc7b08116302511b8f675346f6aea6d3524e41"
+    },
     {
       "path": "mods/create-1.21.1-6.0.10-280-slim.jar",
       "size": 17452009,
@@ -27,14 +37,34 @@
       "sha256": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e"
     },
     {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "size": 368896,
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+    },
+    {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.482.jar",
       "size": 7103912,
       "sha256": "888be62ca773423c9cea78fe85085a8b87da2b4103178c8ca6951515f563ddd2"
     },
     {
+      "path": "mods/journeymap-neoforge-1.21.1-6.0.0-beta.53.jar",
+      "size": 3538766,
+      "sha256": "f1d6b029e969104743a5a37b7ef4b5fe3321780c110d92ce6b11d144c74775cd"
+    },
+    {
+      "path": "mods/lootr-neoforge-1.21.1-1.11.36.116.jar",
+      "size": 970239,
+      "sha256": "a7f14eacdfd805f90acb25f0759f793f933664a61dc6e354c1bdb7b8df2265bd"
+    },
+    {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "size": 347249,
       "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1"
+    },
+    {
+      "path": "mods/netprodis-2.0.0+1.21.jar",
+      "size": 24425,
+      "sha256": "10e2911705a686f964781e4b94f6e02953f5e13fe379a2dac35e6efca3b3a973"
     },
     {
       "path": "mods/oceduessentials-1.0.0.jar",
@@ -57,6 +87,11 @@
       "sha256": "a34a9ae824ed03ca0269d614b7630fd65b201d33709206281e7880500cbb7593"
     },
     {
+      "path": "mods/polymorph-neoforge-1.0.6+1.21.1.jar",
+      "size": 172781,
+      "sha256": "2e50e96536dc1bce011f79c1af5ec2aba7e91f7c778b202359a0d1b838d253ef"
+    },
+    {
       "path": "mods/ponder-neoforge-1.0.82+mc1.21.1.jar",
       "size": 820109,
       "sha256": "0cf4611ad853042b689ac386184c5bbe02950efcffddb49e5f604e82baddb0dc"
@@ -65,6 +100,11 @@
       "path": "mods/rdpmouse-neoforge-1.21.1-1.0.0.jar",
       "size": 13077,
       "sha256": "a120f8f35050efca82bb1c1bb5b0e41fd5277398ca194201fce6a58d294ab507"
+    },
+    {
+      "path": "mods/reeses-sodium-options-neoforge-2.0.5+mc1.21.1.jar",
+      "size": 102039,
+      "sha256": "492343c8c09f531d6d9b4b416401cf4aa18400b14aab4bb21fa5cba8e8b8d55d"
     },
     {
       "path": "mods/Registrate-MC1.21-1.3.0+67.jar",
@@ -80,6 +120,126 @@
       "path": "mods/ScalableCatsForce-NeoForge-3.7.1-build-11-with-library.jar",
       "size": 16872119,
       "sha256": "48cc7a8b4448d539aa7f4b56ae899b1484ec40ed8481af56818416726ee01193"
+    },
+    {
+      "path": "mods/ScorchedGuns-1.5.jar",
+      "size": 18972536,
+      "sha256": "6a4237c518fa36a56d3bf2a269fad508e2f4053a51e9c43381709b09806c2001"
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.10.1-mc1.21.1.jar",
+      "size": 1966859,
+      "sha256": "b3e10dd28ba72f2bee961e6e783749f15eca84aee804aad74a4d6c97ddde8a79"
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.8.7+mc1.21.1.jar",
+      "size": 397562,
+      "sha256": "d116168ddbc2d6ba1bfcd6562ebedb5fc8df7b83771ac255dfb63085e6cc40f6"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.12-beta.1+mc1.21.1.jar",
+      "size": 1291422,
+      "sha256": "dc2838d5538db39414171fe86586ab89d1a30d2fd97f59229cc44cf3777f569d"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.25.14.1410(1).jar",
+      "size": 976161,
+      "sha256": "1dfb12c07e69322b874f2a079e81743b9505aa10503cd528f6b97cb832c6ee0f"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.25.14.1410.jar",
+      "size": 976161,
+      "sha256": "1dfb12c07e69322b874f2a079e81743b9505aa10503cd528f6b97cb832c6ee0f"
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.24.jar",
+      "size": 864768,
+      "sha256": "34bd840a3bf8d6934c9bf6f11ce6540ab2decbf5c5039c0b9aaba3b2979ceae3"
+    },
+    {
+      "path": "mods/waystonessable-1.0.7.jar",
+      "size": 113903,
+      "sha256": "617af6cffce9f5a939e1e376972ccba6da6b6eca89edfb92cf98e9e62b3e3c45"
+    },
+    {
+      "path": "resourcepacks/.index/create-computercraft.pw.toml",
+      "size": 804,
+      "sha256": "969866e2d0644fe96c1d51033aa951ff1a868da9a73b6bdca43e47e6f7566904"
+    },
+    {
+      "path": "resourcepacks/.index/create-legacy-copper-continued.pw.toml",
+      "size": 691,
+      "sha256": "3e9ad08eb7bdb2195e907e70dbc976bf7e2fc8068c623803b76b0934b9c7792d"
+    },
+    {
+      "path": "resourcepacks/.index/create-sophisticated-storages.pw.toml",
+      "size": 926,
+      "sha256": "d1659fac36cda99ef18368985e0859830a93e70c1a235a4a9d529f21e540e350"
+    },
+    {
+      "path": "resourcepacks/.index/mandalas-gui-dark-mode.pw.toml",
+      "size": 912,
+      "sha256": "11da65202d31d73709ee7d8f145159cad2514f5e8561f4ed53f1511001d89bc8"
+    },
+    {
+      "path": "resourcepacks/.index/vuls-create-cursors.pw.toml",
+      "size": 676,
+      "sha256": "2717040cd1579037dd04e03b8c4101b096fa9d360af76657e3435fdd0d9c1377"
+    },
+    {
+      "path": "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
+      "size": 237777,
+      "sha256": "2e61371fff5a0db6b602fc9d74beebb9f42966f36527801195d477e1500c26dc"
+    },
+    {
+      "path": "resourcepacks/Create Computers 1.2.1 - 1.20.1 Resource Pack Only.zip",
+      "size": 271976,
+      "sha256": "e2f8073ab829ee062dc1b3ae492113042809d9532987d7a265e0e9aab251f7f4"
+    },
+    {
+      "path": "resourcepacks/Created Simple Storage 1.3.zip",
+      "size": 162671,
+      "sha256": "ff9d7408a01e607d2578a00ba2f3b5d46f18baccbb2b7f5442a74a622161f553"
+    },
+    {
+      "path": "resourcepacks/CreateSophBackpacks.zip",
+      "size": 557473,
+      "sha256": "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+    },
+    {
+      "path": "resourcepacks/CreateSophStorage.zip",
+      "size": 613558,
+      "sha256": "2920d92df7a14d5ff3fcc5b73c6f384d1586096bf86f9a38bfb3b7d33ecf53e1"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.10.4.zip",
+      "size": 850941,
+      "sha256": "8e44b29560d2e7d952c0a4f77f0451e6dcb048f827189bffc712b446be8de7f2"
+    },
+    {
+      "path": "resourcepacks/LegacyCopperContinued-1.2.zip",
+      "size": 98158,
+      "sha256": "7c3961ee5ffe0b08ecd4ae8b5440d594b7b93cf9538a8c2c4c9a8448d21464be"
+    },
+    {
+      "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+      "size": 726042,
+      "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb"
+    },
+    {
+      "path": "resourcepacks/VUL's Create Cursors v1.0.zip",
+      "size": 8824,
+      "sha256": "520c79fc91e779558f5f5c39d7d614e7d294262ced7fbefa877fc9d03d97d844"
+    },
+    {
+      "path": "resourcepacks/waystones_1.21.1.zip",
+      "size": 228331,
+      "sha256": "8bf91c6140d71038e0b36b46a12229cd767bea01b8db3d5daf27fc12634fc107"
+    },
+    {
+      "path": "resourcepacks/§lColourful Containers§8.zip",
+      "size": 629817,
+      "sha256": "a96349962b926856145f5d1d4a18db387c08f86aef66d20e67dba50fc38008aa"
     },
     {
       "path": "skins/BALARA.png",
