@@ -1,0 +1,17 @@
+{
+  "general": {
+    "displayTooltip": true,
+    "displayMode": "HOLD_KEY",
+    "previewMode": false,
+    "itemModNameTooltip": true
+  },
+  "overlay": {
+    "overlayPosX": 0.0,
+    "overlayPosY": 0.0,
+    "anchorX": 0.0,
+    "anchorY": 0.0,
+    "overlayScale": 0.9,
+    "flipMainHand": false,
+    "squareBorder": false
+  }
+}

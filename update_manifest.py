@@ -15,6 +15,19 @@ CLIENT_ONLY_MOD_PREFIXES = (
     "skinlayers3d-",
     "chat_heads-",
     "oceduskins-",
+    "mousetweaks-",
+    "appleskin-",
+    "badoptimizations-",
+    "chloride-",
+    "cullleaves-",
+    "cull-leaves-",
+    "dynamiclights-",
+    "fastipping-",
+    "notenoughcrashes-",
+    "trashslot-",
+    "travelerstitles-",
+    "item_descriptions-",
+    "immersiveoverlays-",
 )
 
 
