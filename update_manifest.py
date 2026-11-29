@@ -65,7 +65,7 @@ def generate_manifest() -> dict:
         "version": datetime.now(timezone.utc).strftime("%Y.%m.%d-%H%M"),
         "minecraft_version": "1.21.1",
         "loader": "neoforge",
-        "loader_version": "21.1.262",
+        "loader_version": "21.1.265",
         "sync_dirs": SYNC_DIRS,
         "client_only_prefixes": list(CLIENT_ONLY_MOD_PREFIXES),
         "files": files,
