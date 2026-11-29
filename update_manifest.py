@@ -27,6 +27,7 @@ CLIENT_ONLY_MOD_PREFIXES = (
     "travelerstitles-",
     "item_descriptions-",
     "immersiveoverlays-",
+    "minecraft-cursor-",
 )
 
 
