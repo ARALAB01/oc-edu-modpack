@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-2020",
+  "version": "2026.11.29-2111",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -138,6 +138,12 @@
       "size": 527889,
       "sha256": "d0b0a80a241078f917afb96e53821d7c70c38faebaca9adee0c86a9a8cb482c1",
       "side": "client"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "size": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "side": "both"
     },
     {
       "path": "mods/collective-1.21.1-8.88.jar",
@@ -602,9 +608,9 @@
       "side": "both"
     },
     {
-      "path": "mods/powergrid-mc1.21.1-0.6.2.jar",
-      "size": 5738480,
-      "sha256": "e40d67a874431925d502af88e85064883c67936cfd689033d7df560cffcf19e7",
+      "path": "mods/powergrid-mc1.21.1-0.5.3.1.jar",
+      "size": 10058174,
+      "sha256": "333aba4730190ba574e9347ae59fbb651ae41450dd62734e213a7043e0b2caec",
       "side": "both"
     },
     {
@@ -716,9 +722,9 @@
       "side": "client"
     },
     {
-      "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
-      "size": 1298413,
-      "sha256": "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79",
+      "path": "mods/sodium-neoforge-0.8.12+mc1.21.1.jar",
+      "size": 1291418,
+      "sha256": "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266",
       "side": "client"
     },
     {
