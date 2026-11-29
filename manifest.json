@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.29-2213",
+  "version": "2026.11.29-2254",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -573,8 +573,8 @@
     },
     {
       "path": "mods/oceduessentials-1.0.0.jar",
-      "size": 201229,
-      "sha256": "40799b06f724b3c636828c88a18af52c93bfbfd321e17ff0f4d19e6e47409e95",
+      "size": 226593,
+      "sha256": "87300f5e3a436a75ee380b4f1b2e4483c43a47a4284d41ccb3a22c2efea6b9dd",
       "side": "both"
     },
     {
@@ -939,8 +939,8 @@
     },
     {
       "path": "skins/BALARA.png",
-      "size": 1625,
-      "sha256": "edccdce043547ae4934c2de79401fe444161787698e7934c24f4638a48655565"
+      "size": 1113,
+      "sha256": "e9ae36c7c538570ba4a359dbb38ca5db4a6a26578e022bffb602aff51429ff22"
     }
   ]
 }
