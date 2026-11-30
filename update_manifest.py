@@ -28,6 +28,8 @@ CLIENT_ONLY_MOD_PREFIXES = (
     "item_descriptions-",
     "immersiveoverlays-",
     "minecraft-cursor-",
+    "ryoamiclights-",
+    "obsidianui-",
 )
 
 
