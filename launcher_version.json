@@ -1,5 +1,5 @@
 {
-  "version": "1.7.7",
+  "version": "1.7.8",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.7: Графика по умолчанию — Слабый ПК, убрана ошибка cmd при самообновлении + OC Edu Essentials v1.0.2 (Netty ReadTimeout 120 сек)."
+  "changelog": "v1.7.8: Тихое самообновление через PowerShell без окна cmd + OC Edu Essentials v1.0.3 (реально собран с ConnectionMixin и ServerCommonPacketListenerImplMixin на 120 сек)."
 }

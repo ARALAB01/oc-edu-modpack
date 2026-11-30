@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": "modpack-1.7.8",
+      "date": "2026-11-30",
+      "tag": "МОД 1.0.3 + ЛАУНЧЕР 1.7.8",
+      "author": "ARALAB01",
+      "title": "Фикс сборки OC Edu Essentials v1.0.3 (таймаут 120 сек) и тихое обновление лаунчера 1.7.8",
+      "body": "Важное исправление:\n\nOC Edu Essentials v1.0.3:\n- Пересобран с нуля и проверен: теперь миксины ConnectionMixin (Netty ReadTimeout 120 сек) и ServerCommonPacketListenerImplMixin (KeepAlive 120 сек) гарантированно включены в JAR на сервере и клиенте.\n\nЛаунчер v1.7.8:\n- Самообновление переведено на скрытый PowerShell без окна cmd."
+    },
+    {
       "id": "modpack-1.7.7-jade-lights",
       "date": "2026-11-30",
       "tag": "СБОРКА (JADE + СВЕТ)",
