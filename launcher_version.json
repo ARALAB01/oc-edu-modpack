@@ -1,5 +1,5 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.3: Исправлен порядок ресурс-паков, автоудаление старых ресурс-паков, добавлен Minecraft Cursor (курсоры Create), убрано предупреждение о чате."
+  "changelog": "v1.7.4: Исправлена совместимость MandalasGUI и LegacyCopper (включены вверху списка), квесты переделаны в граф цепочек с иконками и JEI."
 }

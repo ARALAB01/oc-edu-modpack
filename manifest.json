@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.30-0039",
+  "version": "2026.11.30-0102",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -573,8 +573,8 @@
     },
     {
       "path": "mods/oceduessentials-1.0.0.jar",
-      "size": 246036,
-      "sha256": "1555079c76cebaac5ea7fd18ccc2376834a125690e81c5bb2a56869cc674aeb5",
+      "size": 255488,
+      "sha256": "7c47c321ad9ddba94534df87f5b1d2f351902c96782a2ad156c2b86a7b9be0f5",
       "side": "both"
     },
     {
@@ -915,12 +915,12 @@
     {
       "path": "resourcepacks/LegacyCopperContinued-1.2.zip",
       "size": 98158,
-      "sha256": "7c3961ee5ffe0b08ecd4ae8b5440d594b7b93cf9538a8c2c4c9a8448d21464be"
+      "sha256": "40fe38587f958d6a94ee9d34bc0d660184007ffbc5321e370d2c7999f1a78132"
     },
     {
       "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
-      "size": 726042,
-      "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb"
+      "size": 726075,
+      "sha256": "2a7ab2651069a71047d7c095bd9275447b1ce9e02ec383137bd8477183266294"
     },
     {
       "path": "resourcepacks/VUL's Create Cursors v1.0.zip",
