@@ -1,5 +1,5 @@
 {
-  "version": "1.7.12",
+  "version": "1.7.13",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.12: Абсолютный путь к powershell.exe в автоапдейтере (фикс CreateProcess error=2) + OC Edu Essentials v1.0.4 + фикс Jade (слева вверху)."
+  "changelog": "v1.7.13: Полная цепочка из 12 квестов Create 6.0 в OC Edu Essentials v1.0.5 (от андезитового сплава до автофабрики) + кнопка «Загрузить скин» в лаунчере переводит на вкладку «Скин 3D»."
 }
