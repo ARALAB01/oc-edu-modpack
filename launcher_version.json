@@ -1,5 +1,5 @@
 {
-  "version": "1.7.11",
+  "version": "1.7.12",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.11: Добавлен пресет «Самый быстрый» по умолчанию (4 чанка, без облаков/теней/AO/мипмапов, 1 поток Sodium) для самых слабых ПК."
+  "changelog": "v1.7.12: Абсолютный путь к powershell.exe в автоапдейтере (фикс CreateProcess error=2) + OC Edu Essentials v1.0.4 + фикс Jade (слева вверху)."
 }
