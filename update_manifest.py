@@ -23,6 +23,8 @@ CLIENT_ONLY_MOD_PREFIXES = (
     "cull-leaves-",
     "dynamiclights-",
     "fastipping-",
+    "fast-ip-ping-",
+    "distanthorizons-",
     "notenoughcrashes-",
     "travelerstitles-",
     "item_descriptions-",

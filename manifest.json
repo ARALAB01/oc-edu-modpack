@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.11.30-2243",
+  "version": "2026.12.07-1656",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -25,6 +25,8 @@
     "cull-leaves-",
     "dynamiclights-",
     "fastipping-",
+    "fast-ip-ping-",
+    "distanthorizons-",
     "notenoughcrashes-",
     "travelerstitles-",
     "item_descriptions-",
@@ -34,6 +36,11 @@
     "obsidianui-"
   ],
   "files": [
+    {
+      "path": "config/DistantHorizons.toml",
+      "size": 720,
+      "sha256": "e11bf52cb828af4edfd79d32386b6787d2b541774b51ea8a1044bef8f76239c6"
+    },
     {
       "path": "config/jade/jade.json",
       "size": 341,
@@ -304,6 +311,12 @@
       "side": "both"
     },
     {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "size": 31246038,
+      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
+      "side": "client"
+    },
+    {
       "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
       "size": 215883,
       "sha256": "eaece070b290e8399d97dfd01f8e4c0d8da5772efe50d97c99343e35b116cb67",
@@ -319,7 +332,7 @@
       "path": "mods/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
       "size": 10414,
       "sha256": "f849ddf7a3eb39b58d5ad8abc96673130685017f0990620522f4f2a07cf40c55",
-      "side": "both"
+      "side": "client"
     },
     {
       "path": "mods/fastleafdecay-neoforge-1.20-26.3.jar",
@@ -574,15 +587,15 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.0.5.jar",
-      "size": 278076,
-      "sha256": "0156bf53ac91a54d1295ac756253e2193c982ade9a9c96baa58c837a629b2a62",
+      "path": "mods/oceduessentials-1.0.6.jar",
+      "size": 280677,
+      "sha256": "03abffc6d5f9da7adbebed19cf86d15eaf76d2c8a8cabef7ae4194128b63e03a",
       "side": "both"
     },
     {
-      "path": "mods/ocedurebooted-0.1.0.jar",
-      "size": 2006753,
-      "sha256": "c0f9b74ae724eb732633365ac3af935ae69b6016cacb27f9cc5a788c33ef5e6e",
+      "path": "mods/ocedurebooted-0.1.1.jar",
+      "size": 2008969,
+      "sha256": "5024a3e951c50a8385d5fcdea8f6ddc9ba633a38a592738e83f20bad2b2124b1",
       "side": "both"
     },
     {
@@ -751,6 +764,12 @@
       "path": "mods/sophisticatedcore-1.21.1-1.5.44.2506.jar",
       "size": 1857409,
       "sha256": "e984cdc53de9d60f30b213f1171a1c807d86976d4dc8de597b732228be99fe57",
+      "side": "both"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "size": 3642581,
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
       "side": "both"
     },
     {

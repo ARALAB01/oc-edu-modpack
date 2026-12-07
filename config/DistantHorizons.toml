@@ -1,0 +1,33 @@
+# Distant Horizons 3.4.0 - Weak PC Optimized Preset (OC-EDU Rebooted)
+_version = 1
+
+[client]
+quickEnableRendering = true
+qualityPresetSetting = "MINIMUM"
+threadPresetSetting = "MINIMAL_IMPACT"
+
+[client.advanced]
+[client.advanced.graphics]
+enableSsao = false
+enableAntiAliasing = false
+
+[client.advanced.graphics.quality]
+lodChunkRenderDistanceRadius = 48
+horizontalQuality = "LOW"
+verticalQuality = "LOW"
+transparency = "DISABLED"
+lodShading = "MINIMAL"
+ditherDhFade = false
+lodBiomeBlending = 0
+
+[client.advanced.graphics.culling]
+enableCaveCulling = true
+
+[common]
+[common.multiThreading]
+numberOfThreads = 1
+threadRunTimeRatio = 0.25
+
+[common.worldGenerator]
+limitIfServerUnhealthy = true
+pauseIfMovingQuickly = true
