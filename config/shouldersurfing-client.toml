@@ -1,0 +1,20 @@
+# Shoulder Surfing Reloaded client configuration (Left-Shoulder Third-Person Default)
+[perspective]
+	default_perspective = "SHOULDER_SURFING"
+	replace_default_perspective = true
+	remember_last_perspective = true
+
+[camera]
+	# Positive X shifts camera to the left shoulder
+	offset_x = 0.75
+	offset_y = 0.0
+	offset_z = 3.0
+	min_offset_x = -3.0
+	max_offset_x = 3.0
+	min_offset_y = -1.5
+	max_offset_y = 3.0
+	min_offset_z = 1.0
+	max_offset_z = 6.0
+
+[crosshair]
+	crosshair_type = "DYNAMIC"

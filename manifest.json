@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-1500",
+  "version": "2026.12.08-2204",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -55,6 +55,11 @@
       "path": "config/opencomputers/settings.conf",
       "size": 80200,
       "sha256": "2a38bf98963d6b6f148be12098faea5f2b7430a62f3f9548d4351730a12c574a"
+    },
+    {
+      "path": "config/shouldersurfing-client.toml",
+      "size": 483,
+      "sha256": "ff2a29d1f271fea50a19a5267feabc4586f2491c497db586176eb964b28aa142"
     },
     {
       "path": "config/trashslot-common.toml",
@@ -602,9 +607,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.1.1.jar",
-      "size": 372929,
-      "sha256": "93b6c83fb4f378fa3f8ada328c751b6b7266006933cec7ccb5623a1b69a0011b",
+      "path": "mods/oceduessentials-1.1.2.jar",
+      "size": 401653,
+      "sha256": "d6436874725e8b3b7d597bd4fb412700e1f99da813a9496244f1075747e191c2",
       "side": "both"
     },
     {
@@ -749,6 +754,12 @@
       "path": "mods/ScorchedGuns-1.5.jar",
       "size": 18972536,
       "sha256": "6a4237c518fa36a56d3bf2a269fad508e2f4053a51e9c43381709b09806c2001",
+      "side": "both"
+    },
+    {
+      "path": "mods/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar",
+      "size": 435296,
+      "sha256": "d4abd2b8e36e37e4f165ea64c5c581de75cf16337655f684f8bda94be7a36438",
       "side": "both"
     },
     {
