@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-0129",
+  "version": "2026.12.08-0217",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -298,6 +298,18 @@
       "side": "both"
     },
     {
+      "path": "mods/dashpanels_expanded-2.0.1.jar",
+      "size": 148269,
+      "sha256": "dd3bf76a83e10a42fdaec4b61cca01e3f267add4f2a8bf90338ae756eedb49a3",
+      "side": "both"
+    },
+    {
+      "path": "mods/dashpanelsextra-1.4.1.jar",
+      "size": 8515568,
+      "sha256": "2862d12dd0a9a74b214df88189e4fc21092ad43b19ce348af11b3f8e44e5ba4b",
+      "side": "both"
+    },
+    {
       "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "size": 3906057,
       "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
@@ -580,15 +592,15 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.0.6.jar",
-      "size": 280677,
-      "sha256": "03abffc6d5f9da7adbebed19cf86d15eaf76d2c8a8cabef7ae4194128b63e03a",
+      "path": "mods/oceduessentials-1.0.7.jar",
+      "size": 280914,
+      "sha256": "d325ad87ea317244850f3670cfa93210dbab114ccd6526f6ada06931581c3316",
       "side": "both"
     },
     {
-      "path": "mods/ocedurebooted-0.1.1.jar",
-      "size": 2008969,
-      "sha256": "5024a3e951c50a8385d5fcdea8f6ddc9ba633a38a592738e83f20bad2b2124b1",
+      "path": "mods/ocedurebooted-0.2.0.jar",
+      "size": 2027527,
+      "sha256": "b56460d048d620e448f4b2d8a73b67a63b8091aac3c85aedbf39b3a933db07d8",
       "side": "both"
     },
     {
