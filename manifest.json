@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-0217",
+  "version": "2026.12.08-0223",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -634,9 +634,9 @@
       "side": "both"
     },
     {
-      "path": "mods/powergrid-mc1.21.1-0.5.3.1.jar",
-      "size": 10058174,
-      "sha256": "333aba4730190ba574e9347ae59fbb651ae41450dd62734e213a7043e0b2caec",
+      "path": "mods/powergrid-mc1.21.1-0.6.2.jar",
+      "size": 5738480,
+      "sha256": "e40d67a874431925d502af88e85064883c67936cfd689033d7df560cffcf19e7",
       "side": "both"
     },
     {
