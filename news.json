@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": "modpack-2026-12-08",
+      "date": "2026-12-08",
+      "tag": "АДДОНЫ CREATE + ФИКСЫ",
+      "author": "ARALAB01",
+      "title": "Гусеницы, шагоходы Let It Walk!, реактивные трастеры, фикс CarryOn и Jade",
+      "body": "Новые моды для физики Create Aeronautics и важные исправления:\n\nНовые моды:\n- Create: Tracks (1.0.1) — гусеницы и подвеска для вездеходов и танков.\n- Let It Walk! (1.0.0) + Dashpanels (2.1) — шагающие механизмы, мехи и паукообразные конструкции.\n- Create Aeronautics: Gadgets & Gizmos (2.2.0) — реактивные трастеры, микродвигатели и системы управления.\n\nИсправления:\n- CarryOn: запрещено подбирать блоки и сущности OpenComputers (роботов, дронов) и Create Aeronautics / Simulated / Offroad / Sable / Tracks / Let It Walk (больше не мешает физическим конструкциям со скобами).\n- Jade: подсказка перемещена ровно по центру слева (overlayPosX=0.01, overlayPosY=0.5, overlayAnchorY=0.5)."
+    },
+    {
       "id": "modpack-2026-12-07",
       "date": "2026-12-07",
       "tag": "СБОРКА + МОДЫ 1.0.6 / 0.1.1",

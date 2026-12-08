@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.07-1656",
+  "version": "2026.12.08-0129",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -37,14 +37,19 @@
   ],
   "files": [
     {
+      "path": "config/carryon-common.toml",
+      "size": 9440,
+      "sha256": "aa6ac67cff5ebd6a047c9fe5ce72218234bdc1e2efc062ba0c27fd913161621d"
+    },
+    {
       "path": "config/DistantHorizons.toml",
       "size": 720,
       "sha256": "e11bf52cb828af4edfd79d32386b6787d2b541774b51ea8a1044bef8f76239c6"
     },
     {
       "path": "config/jade/jade.json",
-      "size": 341,
-      "sha256": "00bcc10395f2b287a3f0c785863061259cc5ea2c94ffdade473c2ef88e119e8b"
+      "size": 340,
+      "sha256": "d2cd13ca5f1d95439a00300530655539d6d7762494d90fb262d829cd3b992871"
     },
     {
       "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
@@ -287,6 +292,12 @@
       "side": "both"
     },
     {
+      "path": "mods/dashpanels-2.1+neoforge1.21.1.jar",
+      "size": 891155,
+      "sha256": "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b",
+      "side": "both"
+    },
+    {
       "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "size": 3906057,
       "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
@@ -368,6 +379,12 @@
       "path": "mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
       "size": 947335,
       "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+      "side": "both"
+    },
+    {
+      "path": "mods/gadgets-and-gizmos-bundled-2.2.0.jar",
+      "size": 51860295,
+      "sha256": "8c1157465adbd3fef1a693377ae1b4fae4f1344931855eb6942eccc94fa8753e",
       "side": "both"
     },
     {
@@ -467,6 +484,12 @@
       "side": "both"
     },
     {
+      "path": "mods/let_it_walk-1.0.0.jar",
+      "size": 1177338,
+      "sha256": "37c83fa3f8b31148f5822a6719e25e92d27e755ad92aac8866d65b26e3009c61",
+      "side": "both"
+    },
+    {
       "path": "mods/little-structures-mc1.21.x-v2.1.jar",
       "size": 151218,
       "sha256": "53d7e8757257dc7b83a68f3e90210798f0352cc41509b09bfa74f0a7a70acf8e",
@@ -488,36 +511,6 @@
       "path": "mods/maxhealthfix-neoforge-1.21.1-21.1.4.jar",
       "size": 20034,
       "sha256": "762f7ecc02070781119ba50d82c79a5d8c512bb8c78f6dfae0bcc667f7430105",
-      "side": "both"
-    },
-    {
-      "path": "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
-      "size": 661387,
-      "sha256": "070b817d3282760d9789b22ce13779613c8b558e02012fd5884d343175d88fd9",
-      "side": "both"
-    },
-    {
-      "path": "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
-      "size": 1190404,
-      "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
-      "side": "both"
-    },
-    {
-      "path": "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
-      "size": 2080436,
-      "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88",
-      "side": "both"
-    },
-    {
-      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
-      "size": 1261268,
-      "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
-      "side": "both"
-    },
-    {
-      "path": "mods/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
-      "size": 1784829,
-      "sha256": "25c79def993a24b05b0f8494ee9417717d469bc000d5ed7c219b47dcc3b3e9c8",
       "side": "both"
     },
     {
@@ -812,6 +805,12 @@
       "path": "mods/The_Undergarden-1.21.1-0.9.6.jar",
       "size": 45294936,
       "sha256": "49e3db6ce2cf6864e9d45f0633de95bc3ef72cbd5ebffee493fca7198d30ccb0",
+      "side": "both"
+    },
+    {
+      "path": "mods/tracks-neoforge-1.21.1-1.0.1.jar",
+      "size": 166455,
+      "sha256": "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8",
       "side": "both"
     },
     {

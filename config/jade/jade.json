@@ -7,9 +7,9 @@
   },
   "overlay": {
     "overlayPosX": 0.01,
-    "overlayPosY": 0.02,
+    "overlayPosY": 0.5,
     "overlayAnchorX": 0.0,
-    "overlayAnchorY": 0.0,
+    "overlayAnchorY": 0.5,
     "overlayScale": 0.85,
     "flipMainHand": false,
     "overlaySquare": false
