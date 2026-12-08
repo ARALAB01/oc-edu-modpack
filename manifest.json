@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-0226",
+  "version": "2026.12.08-0329",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -50,6 +50,16 @@
       "path": "config/jade/jade.json",
       "size": 340,
       "sha256": "d2cd13ca5f1d95439a00300530655539d6d7762494d90fb262d829cd3b992871"
+    },
+    {
+      "path": "config/opencomputers/settings.conf",
+      "size": 80200,
+      "sha256": "2a38bf98963d6b6f148be12098faea5f2b7430a62f3f9548d4351730a12c574a"
+    },
+    {
+      "path": "config/trashslot-common.toml",
+      "size": 753,
+      "sha256": "561ca5450162a07377bf6a00ac5bb41e063702796a1feace38080655c545f5db"
     },
     {
       "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
@@ -598,9 +608,9 @@
       "side": "both"
     },
     {
-      "path": "mods/ocedurebooted-0.2.0.jar",
-      "size": 2027527,
-      "sha256": "b56460d048d620e448f4b2d8a73b67a63b8091aac3c85aedbf39b3a933db07d8",
+      "path": "mods/ocedurebooted-0.2.1.jar",
+      "size": 2038565,
+      "sha256": "2d9247dd254cff93fe47c454feedd2053f549ee0d511fbca2c56829bf97ebdc4",
       "side": "both"
     },
     {
