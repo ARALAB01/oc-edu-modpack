@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-0403",
+  "version": "2026.12.08-0445",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -43,8 +43,8 @@
     },
     {
       "path": "config/DistantHorizons.toml",
-      "size": 720,
-      "sha256": "e11bf52cb828af4edfd79d32386b6787d2b541774b51ea8a1044bef8f76239c6"
+      "size": 882,
+      "sha256": "91fcd8943101d877d856fc8a332d628974c3de4c314ed2ab57c2aa1188e5405d"
     },
     {
       "path": "config/jade/jade.json",
@@ -602,15 +602,15 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.0.7.jar",
-      "size": 280914,
-      "sha256": "d325ad87ea317244850f3670cfa93210dbab114ccd6526f6ada06931581c3316",
+      "path": "mods/oceduessentials-1.0.8.jar",
+      "size": 291685,
+      "sha256": "2ac97a957ffaf4042755ef192af2ef31268f50215686404292692761c3cb3153",
       "side": "both"
     },
     {
-      "path": "mods/ocedurebooted-0.2.2.jar",
-      "size": 2041191,
-      "sha256": "2d392061a6626644a710b13bf2ee4d803eb7ee5f6b8ec5d758ede3ccca8ce4d1",
+      "path": "mods/ocedurebooted-0.2.3.jar",
+      "size": 2041314,
+      "sha256": "d503a3f61013be251ea6511d173d4b12abc5204bf1e0da4d9c438bbf498a0614",
       "side": "both"
     },
     {

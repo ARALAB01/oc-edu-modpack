@@ -31,3 +31,9 @@ threadRunTimeRatio = 0.25
 [common.worldGenerator]
 limitIfServerUnhealthy = true
 pauseIfMovingQuickly = true
+
+[common.logging]
+[common.logging.warning]
+showGarbageCollectorWarning = false
+showLowMemoryWarningOnStartup = false
+showHighVanillaRenderDistanceWarning = false
