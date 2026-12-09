@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.09-0119",
+  "version": "2026.12.09-0129",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -623,9 +623,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.1.5.jar",
-      "size": 422522,
-      "sha256": "709cde38e6fedd5198e815e7d789d3d1724ac7df63625b1da5cd2174bb5ec697",
+      "path": "mods/oceduessentials-1.1.6.jar",
+      "size": 428515,
+      "sha256": "a65baf316c1a639a02caebf8ba5d645d5d5818eeeacee6a8f36e31df193ffba0",
       "side": "both"
     },
     {
@@ -752,6 +752,12 @@
       "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
       "size": 12986135,
       "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+      "side": "both"
+    },
+    {
+      "path": "mods/sable_player_ragdoll-1.21.1-0.8.1.jar",
+      "size": 1529122,
+      "sha256": "52231de8cf20713040e948ec41c0813d8b1eab2e7ec327c1ff5da8bdc3ba33fd",
       "side": "both"
     },
     {
