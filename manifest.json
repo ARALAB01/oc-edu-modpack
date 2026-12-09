@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.08-2336",
+  "version": "2026.12.09-0013",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -245,6 +245,12 @@
       "path": "mods/create_simple_ore_doubling-1.6.0-neoforge-1.21.1.jar",
       "size": 127968,
       "sha256": "4e7fd04a0a867a3df96c4abff85bd7a325c67cd666a6a744a98b6bbcf9fb93d5",
+      "side": "both"
+    },
+    {
+      "path": "mods/create_submarine-3.4.8.jar",
+      "size": 12435647,
+      "sha256": "fbba14e1fd94420903f6515820378fd76eba935edef6914f36faa42db84816ef",
       "side": "both"
     },
     {
@@ -602,9 +608,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.1.2.jar",
-      "size": 403000,
-      "sha256": "ff30d3ec443be825287a47358231c3fff86214e57a48f096d21989f664ec5e2a",
+      "path": "mods/oceduessentials-1.1.3.jar",
+      "size": 414245,
+      "sha256": "047a188604f0bd9cc8c5b5c5f2b029319ca7f37dbb0bd37649eb82c4bb725dc6",
       "side": "both"
     },
     {
