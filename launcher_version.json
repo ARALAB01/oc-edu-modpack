@@ -1,5 +1,5 @@
 {
-  "version": "1.7.14",
+  "version": "1.7.15",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.14: Отключён хоткей T у TrashSlot (не срабатывает в GUI робота), обновлённый планшет OC-EDU v0.2.1 (миникарта, вкладки, стиль блоков, заметки, учебник), моментальная сборка и разборка без потерь."
+  "changelog": "v1.7.15: Перевод запуска Minecraft (Java 21) на Generational ZGC (-XX:+UseZGC -XX:+ZGenerational) для Distant Horizons и более плавного FPS."
 }
