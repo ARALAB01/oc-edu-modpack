@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.09-1254",
+  "version": "2026.12.09-1257",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -623,9 +623,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.3.2.jar",
-      "size": 458457,
-      "sha256": "baf380c609b31c3b8be0f58ad6259a2c792d267cb6a75eb879b27a003963aef6",
+      "path": "mods/oceduessentials-1.3.3.jar",
+      "size": 458485,
+      "sha256": "cb82f4dcfbdbe9d9aa7292d5ccf52024a5123848736f7793d9467363bc43e60d",
       "side": "both"
     },
     {
