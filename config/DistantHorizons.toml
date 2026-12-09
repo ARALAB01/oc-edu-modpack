@@ -7,6 +7,10 @@ qualityPresetSetting = "MINIMUM"
 threadPresetSetting = "MINIMAL_IMPACT"
 
 [client.advanced]
+[client.advanced.autoUpdater]
+enableAutoUpdater = false
+enableSilentUpdates = false
+
 [client.advanced.graphics]
 enableSsao = false
 enableAntiAliasing = false

@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.09-0152",
+  "version": "2026.12.09-0857",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -38,8 +38,8 @@
   "files": [
     {
       "path": "config/carryon-common.toml",
-      "size": 9440,
-      "sha256": "aa6ac67cff5ebd6a047c9fe5ce72218234bdc1e2efc062ba0c27fd913161621d"
+      "size": 9534,
+      "sha256": "ff012bf34d5de2129e656fd3039f8f4b986f13f467f15d713be4d57691399faf"
     },
     {
       "path": "config/create_submarine-client.toml",
@@ -58,8 +58,8 @@
     },
     {
       "path": "config/DistantHorizons.toml",
-      "size": 882,
-      "sha256": "91fcd8943101d877d856fc8a332d628974c3de4c314ed2ab57c2aa1188e5405d"
+      "size": 967,
+      "sha256": "13284012bb1aae456d31624205924b8a9e52ce9d4fcb5c45df927db6835f5e65"
     },
     {
       "path": "config/jade/jade.json",
@@ -623,9 +623,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduessentials-1.1.7.jar",
-      "size": 435318,
-      "sha256": "17fecb7c6234337b3914782da87d4325562a81d2812d0bece9f7aea411f074ef",
+      "path": "mods/oceduessentials-1.1.8.jar",
+      "size": 436959,
+      "sha256": "bc6115f17cbaa874a53d2aaaac958672e8542b09805c065e8470a0e52c6c5c17",
       "side": "both"
     },
     {
@@ -635,9 +635,9 @@
       "side": "both"
     },
     {
-      "path": "mods/oceduskins-1.0.0.jar",
-      "size": 8208,
-      "sha256": "5d3a4c1dfa81b719e84637f8c16545998db5ca4477e19b18e403049e3d88a3cd",
+      "path": "mods/oceduskins-1.0.1.jar",
+      "size": 9483,
+      "sha256": "86c7ef882a0c92283395f976a2c451fefae24a2fbdf20a341835b26e154e1228",
       "side": "client"
     },
     {
