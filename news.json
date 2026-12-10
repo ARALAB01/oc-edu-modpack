@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": "modpack-2026-12-10-roundtrip",
+      "date": "2026-12-10",
+      "tag": "ПЛАНШЕТ 0.2.6",
+      "author": "ARALAB01",
+      "title": "Полный roundtrip Lua ↔ Блоки для всех категорий робота и OC API",
+      "body": "Исправлен обратный перевод Lua → Блоки в планшете OC-EDU:\n- Циклы и OS: блок Break теперь корректно генерирует break вместо return nil и разбирается обратно; require(\"\") с пустой строкой разбирается в блок Библиотека require.\n- Робот (Действия, Инвентарь, Сенсоры): добавлен разбор drain/fill, select/count/space/drop/suck/transferTo/inventorySize/compareTo, compareUp/compareDown/level/tankLevel/tankSpace.\n- ОС (Компоненты, События, Файлы, Редстоун, Модем, Модули): добавлен разбор component.*, event.*, fs.*, redstone.*/rs.*, modem.*, geolyzer.*, navigation.*, crafting.*, inventory_controller.*, tank_controller.*, hologram.*."
+    },
+    {
       "id": "modpack-2026-12-10-v146",
       "date": "2026-12-10",
       "tag": "ИСПРАВЛЕНИЕ ПАРСЕРА LUA↔БЛОКИ, ВКЛАДОК И ТАБЛИЦ",
