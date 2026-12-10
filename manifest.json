@@ -63,8 +63,8 @@
     },
     {
       "path": "config/jade/jade.json",
-      "size": 340,
-      "sha256": "d2cd13ca5f1d95439a00300530655539d6d7762494d90fb262d829cd3b992871"
+      "size": 357,
+      "sha256": "8f325ea1cb8871604315d6c99696846f9bbbc86459fb5c6daa7708b791ed0411"
     },
     {
       "path": "config/opencomputers/settings.conf",
