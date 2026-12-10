@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.10-1245",
+  "version": "2026.12.10-1256",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -43,23 +43,23 @@
     },
     {
       "path": "config/create_submarine-client.toml",
-      "size": 67,
-      "sha256": "68e2b0fe625068bde9585fc8921c515b87ecef98d16466ac9240acfc0f28d3f9"
+      "size": 70,
+      "sha256": "92c28c32fdf37b82a5311cf4c543824f441c83bb0468942e4c64404529ef781f"
     },
     {
       "path": "config/create_submarine-server.toml",
-      "size": 42,
-      "sha256": "f35da6f844926c0abdff24de5c0ed60658617e443157b9a1e12a492e83134a45"
+      "size": 44,
+      "sha256": "0ca137103b5f0a25a968f273dad74ddf10f40ad408ae012d27e587f58b9fd517"
     },
     {
       "path": "config/create_submarine_client_state.json",
-      "size": 126,
-      "sha256": "113b8fad2c96c1e48a34fb15657fe0c30e0724f73de79a534bca99baa451c01d"
+      "size": 132,
+      "sha256": "75970714d543acb6ee49f8a2acb7d5f648cc6b040fbdd1a4c7e096ac2db66745"
     },
     {
       "path": "config/DistantHorizons.toml",
-      "size": 967,
-      "sha256": "13284012bb1aae456d31624205924b8a9e52ce9d4fcb5c45df927db6835f5e65"
+      "size": 1010,
+      "sha256": "43115b52d92fda58c2e1cd43a4fbc23b828f352d96f83430b1e89c88c6599dff"
     },
     {
       "path": "config/jade/jade.json",
