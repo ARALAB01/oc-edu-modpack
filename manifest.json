@@ -629,12 +629,6 @@
       "side": "both"
     },
     {
-      "path": "mods/ocedurebooted-0.2.5.jar",
-      "size": 2039530,
-      "sha256": "25bc1f79f534e0ab34161184398517fa4c71f3c06bdce58ea92fe38decaaf78d",
-      "side": "both"
-    },
-    {
       "path": "mods/ocedurebooted-0.2.6.jar",
       "size": 2053089,
       "sha256": "00c489b442d3416ffa93e60e2c758ae79b8b1b4636ac56bd0a45687a66db7907",
