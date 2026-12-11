@@ -1,5 +1,5 @@
 {
-  "version": "1.7.15",
+  "version": "1.7.16",
   "jar_url": "https://raw.githubusercontent.com/ARALAB01/oc-edu-modpack/main/launcher/OCEduLauncher.jar",
-  "changelog": "v1.7.15: Перевод запуска Minecraft (Java 21) на Generational ZGC (-XX:+UseZGC -XX:+ZGenerational) для Distant Horizons и более плавного FPS."
+  "changelog": "v1.7.16: Авто-отключение DistantHorizons и Flywheel (flywheel:off), mipmapLevels=0 для пресетов «Самый быстрый» / «Слабый ПК», а также G1GC и лимит RAM до 5 ГБ на ПК с 8 ГБ ОЗУ."
 }
