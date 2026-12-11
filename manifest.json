@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.10-1259",
+  "version": "2026.12.11-1031",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -67,6 +67,11 @@
       "sha256": "8f325ea1cb8871604315d6c99696846f9bbbc86459fb5c6daa7708b791ed0411"
     },
     {
+      "path": "config/modernfix-mixins.properties",
+      "size": 72,
+      "sha256": "556daab3fd1867f3d5d0d585532bf281ea76271536164593c3ccefe468d3d7f7"
+    },
+    {
       "path": "config/opencomputers/settings.conf",
       "size": 80200,
       "sha256": "2a38bf98963d6b6f148be12098faea5f2b7430a62f3f9548d4351730a12c574a"
@@ -86,12 +91,6 @@
       "path": "mods/almostunified-neoforge-1.21.1-1.4.2.jar",
       "size": 295093,
       "sha256": "65202adf4dccf7b3033537e539e23eccc541c6a15ad88d87fa1c5a09ceb3359f",
-      "side": "both"
-    },
-    {
-      "path": "mods/amendments-1.21-2.3.1-neoforge.jar",
-      "size": 1238829,
-      "sha256": "ac3cdde90252d76f5580e71f0ee58d9ad454133d592adec0355f26f878c34ef0",
       "side": "both"
     },
     {
@@ -347,24 +346,6 @@
       "side": "both"
     },
     {
-      "path": "mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
-      "size": 171557,
-      "sha256": "361d1025a8a81f8e77d21da5332bd8390c80c316bae256f8513de97c9f6c9970",
-      "side": "both"
-    },
-    {
-      "path": "mods/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
-      "size": 167853,
-      "sha256": "9ea9e986a09f72c5a40b0ec571c64b802e16f0b4d15b0be452c1d71ceddd1726",
-      "side": "both"
-    },
-    {
-      "path": "mods/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
-      "size": 172170,
-      "sha256": "2c36dd055872aa7643f2a4cc787c998dcddf62910d17c4a166d250f6d55e6cbe",
-      "side": "both"
-    },
-    {
       "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
       "size": 31246038,
       "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
@@ -573,6 +554,12 @@
       "size": 289244,
       "sha256": "87888ffccb35e367c47a3e3a35a9adb12d0ab9b414652e183f4d05f63ca58c62",
       "side": "client"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "size": 643128,
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+      "side": "both"
     },
     {
       "path": "mods/monolib-neoforge-1.21.1-4.1.2.jar",
@@ -818,12 +805,6 @@
       "path": "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
       "size": 593501,
       "sha256": "3d3edbae6ccef1272a09bfe3d05c10afc4841ab74ab3455cc3a2ef60c8608c54",
-      "side": "both"
-    },
-    {
-      "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
-      "size": 13944698,
-      "sha256": "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0",
       "side": "both"
     },
     {
