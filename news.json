@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": "modpack-2026-12-12-robot-crash-fix",
+      "date": "2026-12-12",
+      "tag": "ФИКС КРАША РОБОТА",
+      "author": "ARALAB01",
+      "title": "Исправлен вылет при ломании робота (RobotRendererMixin)",
+      "body": "В OC Edu Rebooted (0.2.6) исправлена критичная ошибка рендера в одиночке и мультиплеере:\n- При ломании робота (или отображении трещины разрушения у другого игрока) OpenComputers отправлял вершины без UV0/UV2/Normal в буфер трещины, вызывая IllegalStateException: Missing elements in vertex: UV0, UV2, Normal.\n- Добавлен клиентский RobotRendererMixin, перенаправляющий POSITION_COLOR геометрию индикатора шасси напрямую в базовый буфер."
+    },
+    {
       "id": "modpack-2026-12-11-lowpc-opt",
       "date": "2026-12-11",
       "tag": "ОПТИМИЗАЦИЯ 8 ГБ ОЗУ",
