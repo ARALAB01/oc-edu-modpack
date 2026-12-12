@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "id": "modpack-2026-12-12-textbook-projects",
+      "date": "2026-12-12",
+      "tag": "УЧЕБНИК + НОВЫЕ БЛОКИ",
+      "author": "ARALAB01",
+      "title": "Новые проекты в учебнике: Сборщик роботов и Автоустановка OpenOS",
+      "body": "В планшете OC-EDU (ocedurebooted 0.2.6) добавлены 2 новых проектных урока и недостающие блоки:\n- Миссия 3: Сборщик роботов (работа со списками, сканер шаблонов, универсальная библиотека /lib/inv_utils.lua и автосборка по запросу).\n- Миссия 4: Автоустановка OpenOS (станция робот + компьютер + модем на порту 100).\n- Новые блоки с полным roundtrip Lua ↔ Блоки: inventory_controller.getStackInInternalSlot, assembler.start, assembler.status и os.execute."
+    },
+    {
       "id": "modpack-2026-12-12-robot-crash-fix",
       "date": "2026-12-12",
       "tag": "ФИКС КРАША РОБОТА",
