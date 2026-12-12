@@ -1,6 +1,6 @@
 {
   "name": "OC Edu Rebooted Modpack",
-  "version": "2026.12.12-0434",
+  "version": "2026.12.12-0451",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
@@ -8,7 +8,8 @@
     "mods",
     "config",
     "skins",
-    "resourcepacks"
+    "resourcepacks",
+    "oc-edu"
   ],
   "client_only_prefixes": [
     "sodium-",
@@ -593,14 +594,14 @@
     },
     {
       "path": "mods/oceduessentials-1.4.4.jar",
-      "size": 488565,
-      "sha256": "c7234e392ccd8f48235d6d5c1ccb1d3b1f9c8287e03195da1b24de68deedaf9b",
+      "size": 490074,
+      "sha256": "d7dd72561e8a153498292350cb8dee1e429f80a68a03b86b20a176030b0aafe2",
       "side": "both"
     },
     {
       "path": "mods/ocedurebooted-0.2.6.jar",
-      "size": 2069486,
-      "sha256": "f2b48b8f109d4198aedad46ba5e14487c3c66be2b32953a76d8eb04cdc551091",
+      "size": 2070175,
+      "sha256": "1a10af08e1c6acf4936e4131446ecc4d614b3e8caf511cfce5e46d26992359d3",
       "side": "both"
     },
     {
@@ -890,6 +891,166 @@
       "size": 198183,
       "sha256": "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
       "side": "both"
+    },
+    {
+      "path": "oc-edu/tutorials/archive/archive_hello.md",
+      "size": 394,
+      "sha256": "cf3e38ab31c752357aa8f897f2bce09bb8d2087580b20d69bbe6e02f3345ebc2"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/area_lua_basics.md",
+      "size": 706,
+      "sha256": "5b6296305feb80643ca5f19e1288b9370398a08efb5ded2f67410e87caa2da94"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/area_oc_architecture.md",
+      "size": 922,
+      "sha256": "ac6372faa0b6e92928f4529d8ec6f22cb1a0c24a270368739cccc26bbf450f95"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_component_api.md",
+      "size": 1898,
+      "sha256": "8930af36acd85fa1bd8efcdf220e33a269606b7390c9a55782150f9950ac00ce"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_computer_os.md",
+      "size": 1822,
+      "sha256": "d8a2460a14e992bfa29dd0f9426dda410154852d652e6b821da03f2fa3b2376a"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_drone_api.md",
+      "size": 1678,
+      "sha256": "6fae43b66b2e03ef71cc1d50e3237cbd3b95f4b4db3e304211eac27c880cad47"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_event_api.md",
+      "size": 1620,
+      "sha256": "f8dbf52e2623514a0075fe3d01af1506cd067b216ee139623ac54b78a7ea4b77"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_filesystem.md",
+      "size": 1623,
+      "sha256": "5eaa08aeca2ab6b85dbe8763fcfeadd830af8f94671c9a590d2fe566b97c824d"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_gpu_holo.md",
+      "size": 1551,
+      "sha256": "345320ed98c2154ace52fe068232440208f85553779276768142eb5cbcc3a5ea"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_modem_api.md",
+      "size": 1715,
+      "sha256": "8de4406d796518c7364583fb89c8ac1c7b4ba20e7f6d421ca3a4509305999af1"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_peripherals.md",
+      "size": 2218,
+      "sha256": "ce1b8dc21bdd2b6bd4de20fc2523af3350d7f5ab723d9b7ecbd44432e9a21126"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_redstone_api.md",
+      "size": 1487,
+      "sha256": "050bd992843f81cb3aac7029a9270f0fdee975c8f2fa87c1df8ef22ea3e4dba6"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_robot_api.md",
+      "size": 4953,
+      "sha256": "ab41b7bd2c7b3f90eb32ef165082493098856fc6dcd59bc411def349a42fc248"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_sides_colors.md",
+      "size": 1414,
+      "sha256": "7dbffb4babc495894395d66fc8c3b512323585b1467b157548e1ffa710b42d56"
+    },
+    {
+      "path": "oc-edu/tutorials/areas/doc_tables_lists.md",
+      "size": 1540,
+      "sha256": "f1efeff36fc7fb8f56214433c956d1d87fd08da5cf487e521d1a63bca64932db"
+    },
+    {
+      "path": "oc-edu/tutorials/projects/proj_auto_os_installer.md",
+      "size": 4359,
+      "sha256": "98333b573c80dea2327d732b2626e148c32a2068e7ac21b83bda71725c8be035"
+    },
+    {
+      "path": "oc-edu/tutorials/projects/proj_lumberjack.md",
+      "size": 1235,
+      "sha256": "ddc37ea9c3a9b48020a2bd3bd2bc51c6989ce70a1a7000959e65baf4ee1ee3cc"
+    },
+    {
+      "path": "oc-edu/tutorials/projects/proj_miner.md",
+      "size": 1657,
+      "sha256": "f83a9437388f69061068db87ee449529ea9f5e379f65aef51773f9eff749dee3"
+    },
+    {
+      "path": "oc-edu/tutorials/projects/proj_robot_assembler.md",
+      "size": 12021,
+      "sha256": "b956d8347f8559166c07eceb48e05feca8b6765b41f9ffaf397dca6fe9d93d0a"
+    },
+    {
+      "path": "oc-edu/tutorials/projects/proj_robot_station.md",
+      "size": 3737,
+      "sha256": "d3d558006906887650ec6d2757dd8c7e398dfcf21470579677865b2ac05653de"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_api_cheatsheet.md",
+      "size": 22285,
+      "sha256": "d820e75b41bd4a039e2acb33f8a1128a251bb44898d48aa03d311182e338d54f"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_api_peripherals.md",
+      "size": 694,
+      "sha256": "e789f6a26a7094ce9b23e1d9cfe0c9833d5c5213ecaa75460ecbda0de97792ed"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_api_robot.md",
+      "size": 986,
+      "sha256": "7791ef75bd510751438d7efafbcac7f4061f738f6fe71e25e85a8287ce31efc5"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_apu_ram.md",
+      "size": 800,
+      "sha256": "692d678152dcd4ac2e87ba9fd83c5ee6b40703fcbf3e9f1b842be9590fbd9b56"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_bios_disk.md",
+      "size": 689,
+      "sha256": "c4092ff51f89b521d69d2c46cd9800dcd00fb852d9a75fec086ce3bcf771f371"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_inv_upgrades.md",
+      "size": 939,
+      "sha256": "100e0d1a96a84e34aacc81188ca721b9db351804a2e78b4387887000fdcda5b7"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_io_screen.md",
+      "size": 714,
+      "sha256": "66fa12270d386bffbbd57d79ba03f6b282d8e19d7444b0548b3e19f32d474ce2"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_openos_tablet.md",
+      "size": 636,
+      "sha256": "3311eb090cb32b4935ebe715b22ee52a5ece229cb8b4cecbd6d2866b3884fa50"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/res_oc_station.md",
+      "size": 915,
+      "sha256": "b83805a276bf84ca880e825ecfa669950955e938d441e3b61446907a1032ce0e"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/screenshot_35427.png",
+      "size": 49044,
+      "sha256": "6e9420f30eb08f0e2ed43dcae5e977578d353a7be6e57e3ee1b310d923651f03"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/screenshot_48927.png",
+      "size": 19234,
+      "sha256": "5f86ebed9f31e1c64abdc5c12c0a962d8f1cd2416c98977a999f8f1d63d57ab4"
+    },
+    {
+      "path": "oc-edu/tutorials/resources/screenshot_67407.png",
+      "size": 332502,
+      "sha256": "c1d1affae1fb702e4dd73857c17d70a8b398f0941ed1be40c75fbc65eb2446d6"
     },
     {
       "path": "resourcepacks/.index/create-computercraft.pw.toml",

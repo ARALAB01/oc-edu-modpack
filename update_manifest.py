@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timezone
 
 MODPACK_ROOT = os.path.dirname(os.path.abspath(__file__))
-SYNC_DIRS = ["mods", "config", "skins", "resourcepacks"]
+SYNC_DIRS = ["mods", "config", "skins", "resourcepacks", "oc-edu"]
 MANIFEST_PATH = os.path.join(MODPACK_ROOT, "manifest.json")
 
 # Client-only mod filename prefixes (excluded from dedicated server sync)
@@ -45,6 +45,8 @@ def sha256_file(path: str) -> str:
 
 def detect_side(rel_path: str) -> str:
     low = rel_path.lower()
+    if low.startswith("oc-edu/"):
+        return "both"
     if low.startswith("mods/"):
         name = os.path.basename(low)
         if any(name.startswith(p) for p in CLIENT_ONLY_MOD_PREFIXES):
